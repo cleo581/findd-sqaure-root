@@ -1,0 +1,4 @@
+print("fining sqaure root of number")
+print("say any number")
+input=("16")
+print("4)
